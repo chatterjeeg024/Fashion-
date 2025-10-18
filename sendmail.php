@@ -12,7 +12,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     // Prepare email data
     $data = [
         'sender' => ['email' => 'your-email@example.com', 'name' => 'Your Name'], // Set your sender email
-        'to' => [['email' => 'recipient-email@example.com', 'name' => 'Recipient Name']], // Set the recipient
+        'to' => [['email' => 'chatterjeeg024@gmail.com', 'name' => 'gopal']], // Set the recipient
         'subject' => 'New Contact Form Submission',
         'htmlContent' => "
             <h2>New Contact Form Submission</h2>
